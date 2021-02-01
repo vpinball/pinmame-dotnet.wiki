@@ -1,5 +1,3 @@
-# Debugging libpinmame
-
 * Install Visual Studio Code
 * Install `C/C++`, `CMake`, and `CMake Tools` Visual Studio Code Extensions
 * From the command line:
